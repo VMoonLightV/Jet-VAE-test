@@ -1,5 +1,9 @@
 # jet-vae
 
+I cloned this repository from [MLQCD/jet-vae](https://github.com/MLQCD/jet-vae), the codebase for the paper [*An Emergent Variance Scale in Learned Representations of QCD Jets*](https://arxiv.org/abs/2611.35092) by Peiran Li et al.
+
+I added [experiments on MNIST](local/mnist_parameter_scan/README.md) to study how image transformations affect the VAE's posterior variance. I found that Gaussian blur increased the mean log posterior variance, while increasing the ink intensity decreased it. One possible explanation is that these transformations change how widely samples similar to a given image are distributed.
+
 [![Hugging Face Models](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Models-FFD21E?labelColor=555555)](https://huggingface.co/Shayla216/jet-vae-models)
 
 Variational autoencoders for particle jets (quark vs. gluon).
